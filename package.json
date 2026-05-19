@@ -11,6 +11,6 @@
   "dependencies": {
     "@supabase/supabase-js": "^2.99.3",
     "npm-check-updates": "^19.6.5",
-    "nuxt": "^4.4.2"
+    "nuxt": "^4.4.6"
   }
 }
